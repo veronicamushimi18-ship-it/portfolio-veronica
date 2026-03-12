@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Veronica Mushimi</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+
+<!-- Curseur personnalisé -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<header>
+  <nav>
+    <ul>
+      <li><a href="#presentation">Présentation</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ── HERO ── -->
+<section id="presentation" class="presentation">
+  <div class="hero-content">
+    <div class="photo-wrap">
+      <img src="IMG_2757.JPG" class="photo" alt="Veronica Mushimi">
+    </div>
+    <div class="intro">
+      <p class="eyebrow">Portfolio · Développement Web</p>
+      <h1>Bonjour, 
+        je suis Veronica Mushimi</h1>
+      <p>Étudiante en informatique, <strong>passionnée par le développement web</strong> et la création d'applications numériques utiles et élégantes.</p>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Défiler</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ── À PROPOS ── -->
+<section id="apropos">
+  <p class="section-label reveal-block">Qui suis-je ?</p>
+  <h2 class="reveal-block">À propos de moi</h2>
+
+  <p class="reveal-block" style="color: var(--gris); font-size:1.05rem; line-height:1.8; margin-bottom:0.5rem;">
+    Je m'appelle <strong style="color:var(--bleu-dark)">Veronica Mushimi</strong>, étudiante passionnée par l'informatique et le développement web. J'aime apprendre à créer des sites web simples, utiles et bien conçus. Mon objectif est de devenir une développeuse capable de créer des solutions numériques pratiques pour les entreprises et les utilisateurs.
+  </p>
+
+  <div class="about-grid">
+    <div class="about-card reveal-block">
+      <h3>🎯 Passion</h3>
+      <p>Création d'applications web et gestion de bases de données. J'adore transformer des idées en interfaces fonctionnelles.</p>
+    </div>
+    <div class="about-card reveal-block">
+      <h3>📚 Formation</h3>
+      <p>Études en informatique, avec un focus sur le développement web, la conception de projets et les solutions numériques.</p>
+    </div>
+    <div class="about-card reveal-block">
+      <h3>🚀 Objectif</h3>
+      <p>Devenir une développeuse accomplie, capable de répondre aux besoins réels des entreprises avec des outils modernes.</p>
+    </div>
+    <div class="about-card reveal-block">
+      <h3>💡 Approche</h3>
+      <p>Apprendre continuellement, expérimenter, et livrer des projets pensés autant pour l'utilisateur que pour la technique.</p>
+    </div>
+  </div>
+
+  <div class="skills-row reveal-block">
+    <span class="skill-tag" style="animation-delay:0s">HTML</span>
+    <span class="skill-tag" style="animation-delay:0.07s">CSS</span>
+    <span class="skill-tag" style="animation-delay:0.14s">JavaScript</span>
+    <span class="skill-tag" style="animation-delay:0.21s">Bases de données</span>
+    <span class="skill-tag" style="animation-delay:0.28s">Gestion de projet</span>
+    <span class="skill-tag" style="animation-delay:0.35s">UI / UX</span>
+  </div>
+</section>
+
+<!-- ── PROJETS ── -->
+<section id="projets">
+  <p class="section-label">Ce que j'ai créé</p>
+  <h2>Mes Projets</h2>
+
+  <div class="projets">
+
+    <div class="carte">
+      <div class="carte-num">01</div>
+      <h3>Application web de gestion de pharmacie</h3>
+      <p>Gestion des stocks, des ventes et des médicaments d'une pharmacie — une solution complète pensée pour le terrain.</p>
+    </div>
+
+    <div class="carte">
+      <div class="carte-num">02</div>
+      <h3>Portfolio web personnel</h3>
+      <p>Site web personnel présentant mon profil, mes compétences et mes projets de façon claire et professionnelle.</p>
+    </div>
+
+    <div class="carte">
+      <div class="carte-num">03</div>
+      <h3>Application de ventes restaurant</h3>
+      <p>Application permettant la commande et la vente de boissons et plats — interface pensée pour la rapidité et la simplicité.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <p class="section-label">Travaillons ensemble</p>
+  <h2>Contact 📞</h2>
+
+  <form>
+    <div class="form-group">
+      <label>Nom</label>
+      <input type="text" placeholder="Votre nom complet">
+    </div>
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" placeholder="votre@email.com">
+    </div>
+    <div class="form-group">
+      <label>Message</label>
+      <textarea placeholder="Votre message..."></textarea>
+    </div>
+    <button type="submit">Envoyer le message →</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Veronica Mushimi · Portfolio Développement Web
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
